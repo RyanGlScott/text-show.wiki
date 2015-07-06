@@ -1,1 +1,3 @@
-Welcome to the text-show wiki!
+Welcome to the `text-show` wiki!
+
+* [[Naming conventions]]
